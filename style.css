@@ -237,3 +237,38 @@ summary{cursor:pointer;font-weight:600}
  .chips .chip,.format{margin-block-start:5px;margin-inline-end:4px;vertical-align:middle}
  .format{display:inline-flex}.inputs{margin-bottom:9px}
 }
+
+/* TimeTogether logo and translated tagline */
+
+.logo {
+  flex: 0 1 auto;
+  text-align: start;
+  padding-block: 8px;
+}
+
+.logo img,
+.topbar .tools {
+  flex: none;
+}
+
+.logo small {
+  max-width: 23rem;
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: .84rem;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: 1.35;
+}
+
+/* Mobile screen adjustments */
+
+@media (max-width: 720px) {
+  .topbar {
+    flex-wrap: nowrap;
+  }
+
+  .logo small {
+    font-size: .8rem;
+  }
+}
