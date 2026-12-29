@@ -183,7 +183,7 @@ function saveRender(){persist();render()}
 function navigate(k){page=k;render();window.scrollTo(0,0)}
 const navItems=[['convert','ArrowRightLeft'],['clocks','Globe'],['events','CalendarDays'],['templates','MessageSquareText'],['settings','Settings']];
 function header(){
- $('top').innerHTML='<div class="wrap topbar"><button class="logo" data-do="nav" data-i="convert"><img src="./icons/app.svg" alt="">TimeTogether</button><nav>'+navItems.map(([k,i])=>btn('nav',k,i,'tab',k,page===k?'aria-current="page"':'')).join('')+'</nav><div class="tools">'+btn('language',language.toUpperCase(),'Languages','plain')+ib('theme','theme',state.dark?'Sun':'Moon')+ib('help','help','CircleHelp')+'</div></div>';
+ $('top').innerHTML='<div class="wrap topbar"><button class="logo" data-do="nav" data-i="convert"><img src="./icons/app.svg" alt=""><span>TimeTogether<small>'+esc(t('tagline'))+'</small></span></button><nav>'+navItems.map(([k,i])=>btn('nav',k,i,'tab',k,page===k?'aria-current="page"':'')).join('')+'</nav><div class="tools">'+btn('language',language.toUpperCase(),'Languages','plain')+ib('theme','theme',state.dark?'Sun':'Moon')+ib('help','help','CircleHelp')+'</div></div>';
 }
 const isLocal=location.protocol==='file:';
 function foot(){
