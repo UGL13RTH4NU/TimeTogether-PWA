@@ -2475,3 +2475,26 @@ const translations={
   "weekError": "请选择周一至周五中的一天作为开始日期。"
  }
 };
+
+// TimeTogether application tagline
+const taglines = {
+  ar: "حوّل الأوقات ونسّق الفعاليات عبر المناطق الزمنية.",
+  de: "Zeiten umrechnen und Termine über Zeitzonen hinweg koordinieren.",
+  en: "Convert times and coordinate events across time zones.",
+  es: "Convierte horas y coordina eventos entre zonas horarias.",
+  fil: "Mag-convert ng oras at magplano ng mga event sa iba’t ibang time zone.",
+  fr: "Convertissez les heures et coordonnez vos événements entre fuseaux horaires.",
+  id: "Konversi waktu dan koordinasikan acara lintas zona waktu.",
+  it: "Converti gli orari e coordina gli eventi tra fusi orari diversi.",
+  ja: "時刻を変換し、異なるタイムゾーン間でイベントの日時を調整できます。",
+  ko: "시간대별로 시간을 변환하고 행사 일정을 조율하세요.",
+  pl: "Przeliczaj godziny i koordynuj wydarzenia w różnych strefach czasowych.",
+  pt: "Converta horários e coordene eventos em diferentes fusos horários.",
+  ru: "Переводите время и согласовывайте события в разных часовых поясах.",
+  tr: "Saatleri dönüştürün ve farklı saat dilimlerindeki etkinlikleri koordine edin.",
+  zh: "换算不同时区的时间，协调跨时区活动。"
+};
+
+for (const [code, text] of Object.entries(taglines)) {
+  translations[code].tagline = text;
+}
