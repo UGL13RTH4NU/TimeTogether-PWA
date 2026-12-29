@@ -187,7 +187,7 @@ function header(){
 }
 const isLocal=location.protocol==='file:';
 function foot(){
- $('footer').innerHTML='<div class="actions">'+btn('help','help','BookOpen','plain')+(!isLocal&&!standalone()?btn('install','install','Download','plain'):'')+(workerWaiting?btn('update','reload','RefreshCw','primary'):'')+'</div><small>'+(!storageOK?t('storage'):t('local')+(liveReady?' · '+t('offline'):''))+' · v1.7.0</small>';
+ $('footer').innerHTML='<div class="actions">'+btn('help','help','BookOpen','plain')+(!isLocal&&!standalone()?btn('install','install','Download','plain'):'')+(workerWaiting?btn('update','reload','RefreshCw','primary'):'')+'</div><small>'+(!storageOK?t('storage'):t('local')+(liveReady?' · '+t('offline'):''))+' · v1.7.1</small>';
 }
 function formatControl(){
  return '<div class="format" role="group" aria-label="'+esc(t('format'))+'">'+[12,24].map(h=>btn('hours',h+'h','','',h,'aria-pressed="'+(state.h24===(h===24))+'"')).join('')+'</div>';
