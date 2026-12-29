@@ -1,5 +1,5 @@
 // Change the version every time any cached file changes.
-const VERSION='1.7.0', ROOT=self.registration.scope;
+const VERSION='1.7.1', ROOT=self.registration.scope;
 const PREFIX='timetogether:'+ROOT+':', CACHE=PREFIX+VERSION;
 const files=['index.html','style.css','manifest.webmanifest','icons/app.svg','icons/icon-192.png','icons/icon-512.png','icons/mask.png','icons/ridge.svg','js/time.js','js/icons.js','js/languages.js','js/qr.js','js/app.js'];
 const urls=files.map(f=>new URL(f,ROOT).href);
